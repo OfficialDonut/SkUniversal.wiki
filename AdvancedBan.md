@@ -17,7 +17,11 @@
 
 <details>
 <summary>Conditions</summary>
+
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+### **`%offlineplayer% is banned by AdvancedBan`**
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+### **`%offlineplayer% is muted [by AdvancedBan]`**
 </details>
 
 
