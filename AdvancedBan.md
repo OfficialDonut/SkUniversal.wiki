@@ -2,6 +2,7 @@
 
 <details>
 <summary>Events</summary>
+
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━  
 ### **Syntax:**  
 ###### `[on] [AdvancedBan] punish[ment]`
