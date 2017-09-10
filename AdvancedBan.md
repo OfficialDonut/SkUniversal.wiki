@@ -4,7 +4,7 @@
 <summary>Events</summary>
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━  
-### `[on] [AdvancedBan] punish[ment]`
+### `**[on] [AdvancedBan] punish[ment]**`
 
 ### **Event expressions:**
 ###### `[the] [AdvancedBan] punished player`- The player getting punished  
