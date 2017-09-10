@@ -4,15 +4,18 @@
 
 </details>
 
+
 <details>
 <summary>Conditions</summary>
 
 </details>
 
+
 <details>
 <summary>Effects</summary>
 
 </details>
+
 
 <details>
 <summary>Expressions</summary>
