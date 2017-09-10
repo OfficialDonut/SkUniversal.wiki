@@ -1,4 +1,0 @@
-Conditions
-Effects
-Expressions
-Events
