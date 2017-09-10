@@ -5,7 +5,6 @@
 </details>
 
 <details>
-
 <summary>Conditions</summary>
 
 </details>
