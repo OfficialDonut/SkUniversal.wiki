@@ -10,7 +10,7 @@
 `event-player` - The player who completed the requirement  
 `event-string` - The description of the completed requirement  
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━  
-<details>
+</details>
 
 <details>
 <summary>Expressions</summary>  
@@ -39,4 +39,4 @@
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━  
 `[the] (completed|finished) [Autorank] paths of %player%`  
 `%player%'s (completed|finished) [Autorank] paths`  
-<details>
+</details>
