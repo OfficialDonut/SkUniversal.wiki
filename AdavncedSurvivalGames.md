@@ -1,4 +1,6 @@
 # AdvancedSurvivalGames
+## https://www.spigotmc.org/resources/advancedsurvivalgames-teams-solo-games.5715/
+
 <details>
 <summary>Events</summary>
 
