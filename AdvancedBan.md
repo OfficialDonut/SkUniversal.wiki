@@ -19,9 +19,9 @@
 <summary>Conditions</summary>
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-### **`%offlineplayer% is banned by AdvancedBan`**
+**`%offlineplayer% is banned by AdvancedBan`**
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-### **`%offlineplayer% is muted [by AdvancedBan]`**
+**`%offlineplayer% is muted [by AdvancedBan]`**
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 </details>
 
@@ -32,7 +32,7 @@
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━  
 **`[the] [(number|amount) of] [AdvancedBan] warns of %offlineplayer%`**  
 **`%offlineplayer%'s [(number|amount) of] [AdvancedBan] warns`**  
-━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━  
 **`[the] [active] [AdvancedBan] punishments of %offlineplayer%`**  
 **`%offlineplayer%'s [active] [AdvancedBan] punishments`**  
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━  
@@ -53,5 +53,5 @@
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━  
 **`[the] [AdvancedBan] muter of %offlineplayer%`**  
 **`%offlineplayer%'s [AdvancedBan] muter`**  
-━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━  
 </details>
