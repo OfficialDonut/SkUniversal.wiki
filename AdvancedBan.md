@@ -6,7 +6,7 @@
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━  
 `[on] [AdvancedBan] punish[ment]`
 
-#### **Event expressions:**  
+#### **Event expressions:**    
 `[the] [AdvancedBan] punished player`- The player getting punished  
 `[the] [AdvancedBan] punisher`- Returns who punished the player (returns a string since it can be console)  
 `[the] [AdvancedBan] punish[ment] type` - The punishment type (i.e. ban)  
