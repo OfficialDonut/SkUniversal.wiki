@@ -1,8 +1,7 @@
 ##### https://www.spigotmc.org/resources/advancedban.8695/
 
 <details>
-<summary>Events</summary>
-
+<summary>Events</summary>  
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━  
 ### **`[on] [AdvancedBan] punish[ment]`**
 
@@ -17,15 +16,10 @@
 
 <details>
 <summary>Conditions</summary>
-
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 </details>
 
-<details>
-<summary>Effects</summary>
-
-</details>
 
 <details>
 <summary>Expressions</summary>
-
 </details>
