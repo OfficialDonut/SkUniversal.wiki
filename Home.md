@@ -4,5 +4,18 @@ You can find the sytaxes for all events, conditions, effects, and expressions he
 
 - [AdvancedBan](https://github.com/OfficialDonut/SkUniversal/wiki/AdvancedBan)
 - [AdvancedSurvivalGames](https://github.com/OfficialDonut/SkUniversal/wiki/AdvancedSurvivalGames)
+- [Autorank](https://github.com/OfficialDonut/SkUniversal/wiki/Autorank)
+- [BedWars](https://github.com/OfficialDonut/SkUniversal/wiki/BedWars)
+- [ClearLagg](https://github.com/OfficialDonut/SkUniversal/wiki/ClearLagg)
+- [CombatLog](https://github.com/OfficialDonut/SkUniversal/wiki/CombatLog)
+- [Lockette](https://github.com/OfficialDonut/SkUniversal/wiki/Lockette)
+- [LockettePro](https://github.com/OfficialDonut/SkUniversal/wiki/LockettePro)
+- [LWC](https://github.com/OfficialDonut/SkUniversal/wiki/LWC)
+- [MinePacks](https://github.com/OfficialDonut/SkUniversal/wiki/MinePacks)
+- [Parties](https://github.com/OfficialDonut/SkUniversal/wiki/Parties)
+- [PvPLevels](https://github.com/OfficialDonut/SkUniversal/wiki/PvPLevels)
+- [Shopkeepers](https://github.com/OfficialDonut/SkUniversal/wiki/Shopkeepers)
+- [SkyWars (CookLoco)](https://github.com/OfficialDonut/SkUniversal/wiki/SkyWars (CookLoco)
+- [skyWars (Daboross)](https://github.com/OfficialDonut/SkUniversal/wiki/SkyWars (Daboross)
 
 
