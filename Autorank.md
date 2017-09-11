@@ -36,6 +36,7 @@
 ### Completed Requirements
 `[the] completed [Autorank] (requirements|reqs) of %player%`  
 `%player%'s completed [Autorank] (requirements|reqs)`  
+
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━  
 ### Failed Requirements
 `[the] failed [Autorank] (requirements|reqs) of %player%`  
@@ -52,7 +53,7 @@
 `%player%'s eligible [Autorank] paths`  
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━  
-Completed Paths
+### Completed Paths
 `[the] (completed|finished) [Autorank] paths of %player%`  
 `%player%'s (completed|finished) [Autorank] paths`  
 
