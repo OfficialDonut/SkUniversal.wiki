@@ -7,8 +7,8 @@
 `[on] [advanced] (survival games|sg) [player] death`  
 
 #### **Event Expressions:**  
-`[the] [advanced] (survival games|sg) victim` - The player who was killed  
-`[the] [advanced] (survival games|sg) (attacker|killer)` - The killer  
+`[the] [advanced] (survival games|sg) victim`  
+`[the] [advanced] (survival games|sg) (attacker|killer)`  
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━  
 `[on] [advanced] (survival games|sg) game (start|begin)`  
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━  
