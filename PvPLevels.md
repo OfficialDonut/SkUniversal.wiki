@@ -15,7 +15,7 @@
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━  
 ### PvP Kills  
-`[the] [(number|amount) of] pvp kills of %offlineplayer%` 
+`[the] [(number|amount) of] pvp kills of %offlineplayer%`  
 `%offlineplayer%'s [(number|amount) of] pvp kills`   
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 
@@ -35,7 +35,7 @@
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 
 ### XP Progress   
-`[the] pvp [(xp|experience)] progress of %offlineplayer%`
+`[the] pvp [(xp|experience)] progress of %offlineplayer%`  
 `%offlineplayer%'s pvp [(xp|experience)] progress`  
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 
