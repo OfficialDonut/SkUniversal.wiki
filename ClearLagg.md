@@ -13,14 +13,12 @@
 #### **Event expressions:**    
 `[the] entities (cleared|removed|deleted) [by ClearLag[g]]`  
 
-
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━  
 ### TPS Update
 `[on] [ClearLag[g]] TPS update`  
 
 #### **Event values:**    
 `event-number`- The new TPS 
-
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━  
 </details>
