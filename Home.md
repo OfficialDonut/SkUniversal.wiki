@@ -16,6 +16,6 @@ You can find the sytaxes for all events, conditions, effects, and expressions he
 - [PvPLevels](https://github.com/OfficialDonut/SkUniversal/wiki/PvPLevels)
 - [Shopkeepers](https://github.com/OfficialDonut/SkUniversal/wiki/Shopkeepers)
 - [SkyWars (CookLoco)](https://github.com/OfficialDonut/SkUniversal/wiki/SkyWars-(CookLoco))
-- [SkyWars (Daboross)](https://github.com/OfficialDonut/SkUniversal/wiki/SkyWars-(Daboross)
+- [SkyWars (Daboross)](https://github.com/OfficialDonut/SkUniversal/wiki/SkyWars-(Daboross))
 
 
