@@ -28,7 +28,7 @@ Note: For %boolean%, put true if you want it to be editable or false if you don'
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 ### Backpack Contents  
-`[the] (items in|contents of) [the] (back|mine)pack of %player%` 
+`[the] (items in|contents of) [the] (back|mine)pack of %player%`  
 `[the] (items in|contents of) %player%'s (back|mine)pack`  
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 
@@ -38,8 +38,8 @@ Note: For %boolean%, put true if you want it to be editable or false if you don'
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 
 ### Item in Backpack Slot  
-`[[the ]item in] slot %integer% of [the] (back|mine)pack of %player%` 
-`[[the ] item in] slot %integer% of %player%'s (back|mine)pack`  
+`[[the ]item in] slot %integer% of [the] (back|mine)pack of %player%`  
+`[[the ]item in] slot %integer% of %player%'s (back|mine)pack`  
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 
 </details>
