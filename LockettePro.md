@@ -1,1 +1,36 @@
-# LockettePro
+##### https://www.spigotmc.org/resources/lockettepro-uuid-support.20427/
+
+<details>
+<summary>Conditions</summary>
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━  
+### Is Owner   
+`%player% is [the] [LockettePro] owner of %block%`  
+`%block%'s [LockettePro] owner is %player%`  
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 
+### Is User
+`%player% is [a] [LockettePro] user of %block%`    
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━  
+### Is Locked
+`%block% is (locked|protected) [by LockettePro]`    
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━  
+### Is Lockable
+`%block% is (lockable|able to be locked) [by LockettePro]`    
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━  
+</details>
+
+<details>
+<summary>Effects</summary>
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━  
+### Is Owner   
+`(put|place) [a] [LockettePro] sign on [the] %string% [block]face of %block% with %player% as [the] owner`
+
+Note: %string% must be north, south, east, or west (it will default to north if you put an invalid string)    
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 
+</details>
