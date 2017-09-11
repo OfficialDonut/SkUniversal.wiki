@@ -13,6 +13,7 @@
 `[the] [AdvancedBan] punish[ment] type`   
 `[the] [AdvancedBan] punish[ment] reason`  
 `[the] [AdvancedBan] punish[ment] (length|duration)`  
+
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 </details>
 
@@ -22,9 +23,11 @@
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━  
 ### Is Banned   
 `%offlineplayer% is banned by AdvancedBan`  
+
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 
 ### Is Muted
 `%offlineplayer% is muted [by AdvancedBan]`  
+
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━  
 </details>
 
@@ -35,33 +38,41 @@
 ### Warn Number
 `[the] [(number|amount) of] [AdvancedBan] warns of %offlineplayer%`  
 `%offlineplayer%'s [(number|amount) of] [AdvancedBan] warns`  
+
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━  
 ### Active Punishments
 `[the] [active] [AdvancedBan] punishments of %offlineplayer%`  
 `%offlineplayer%'s [active] [AdvancedBan] punishments`  
+
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━  
 ### Ban Reason
 `[the] [AdvancedBan] ban reason of %offlineplayer%`  
-`%offlineplayer%'s [AdvancedBan] ban reason`  
+`%offlineplayer%'s [AdvancedBan] ban reason` 
+ 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 
 ### Remaining Ban Time
 `[the] remaining [AdvancedBan] ban time of %offlineplayer%`  
-`%offlineplayer%'s remaining [AdvancedBan] ban time`  
+`%offlineplayer%'s remaining [AdvancedBan] ban time` 
+ 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 
 ### Banner
 `[the] [AdvancedBan] banner of %offlineplayer%` 
 `%offlineplayer%'s [AdvancedBan] banner`  
+
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━  
 ### Mute Reason
 `[the] [AdvancedBan] mute reason of %offlineplayer%`  
 `%offlineplayer%'s [AdvancedBan] mute reason`  
+
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 ### Remaining Mute Time
 `[the] remaining [AdvancedBan] mute time of %offlineplayer%`  
-`%offlineplayer%'s remaining [AdvancedBan] mute time`  
+`%offlineplayer%'s remaining [AdvancedBan] mute time` 
+ 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━  
 ### Muter
 `[the] [AdvancedBan] muter of %offlineplayer%`  
 `%offlineplayer%'s [AdvancedBan] muter`  
+
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 
 </details>
