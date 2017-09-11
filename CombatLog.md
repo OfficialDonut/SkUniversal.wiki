@@ -2,6 +2,7 @@
 
 <details>
 <summary>Events</summary>
+
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 ### CombatLog Tag
 `[on] [CombatLog] [player] tag`
