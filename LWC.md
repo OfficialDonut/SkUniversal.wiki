@@ -8,11 +8,6 @@
 `%block% is (locked|protected) [by LWC]`  
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━  
-### Is Owner   
-`%player% is [LWC] owner of %block%`  
-`%block%'s [LWC] owner is %player%`   
-
-━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━  
 ### Has Access   
 `%player% (has access to|can access) [LWC] [(locked|protected)]] %block%`  
 
