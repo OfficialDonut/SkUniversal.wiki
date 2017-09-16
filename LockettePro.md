@@ -4,11 +4,6 @@
 <summary>Conditions</summary>
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━  
-### Is Owner   
-`%player% is [the] [LockettePro] owner of %block%`  
-`%block%'s [LockettePro] owner is %player%`  
-
-━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 
 ### Is User
 `%player% is [a] [LockettePro] user of %block%`    
 
@@ -29,6 +24,19 @@
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━  
 ### Is Owner   
 `(put|place) [a] [LockettePro] sign on [the] %string% [block]face of %block% with %player% as [the] owner`
+
+Note: %string% must be north, south, east, or west (it will default to north if you put an invalid string)    
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 
+</details>
+
+<details>
+<summary>Expressions</summary>
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━  
+### Owner   
+`[LockettePro] owner of %block%`  
+`%block%'s [LockettePro] owner`  
 
 Note: %string% must be north, south, east, or west (it will default to north if you put an invalid string)    
 
