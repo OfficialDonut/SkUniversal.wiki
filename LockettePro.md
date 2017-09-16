@@ -38,7 +38,7 @@ Note: %string% must be north, south, east, or west (it will default to north if 
 `[LockettePro] owner of %block%`  
 `%block%'s [LockettePro] owner`  
 
-Note: %string% must be north, south, east, or west (it will default to north if you put an invalid string)    
+Note: It's possible for this to return the wrong player as the owner if there are 2 lock signs directly next to each other but otherwise it'll always be correct    
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 
 </details>
