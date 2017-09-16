@@ -37,4 +37,9 @@
 `%block%'s [LWC] owner`  
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━  
+### Protection Amount   
+`[the] [(number|amount) of] [LWC] protections of %player%`  
+`%player%'s [(number|amount) of] [LWC] protections`  
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━  
 </details>
