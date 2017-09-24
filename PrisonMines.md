@@ -4,14 +4,14 @@
 <summary>Events</summary>  
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-### Prison Reset Begin  
+### Mine Reset Begin  
 `[on] [PrisonMines] mine reset (begin|start)`
 
 #### **Event values:**    
 `event-string` - The name of the mine  
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 
-### Prison Reset Finish  
+### Mine Reset Finish  
 `[on] [PrisonMines] mine reset (finish|end|complete)`
 
 #### **Event values:**    
