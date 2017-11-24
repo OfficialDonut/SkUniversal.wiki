@@ -14,37 +14,45 @@
 <summary>Expressions</summary>
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━  
-### Home Location of Player's Plot
-`[the] home loc[ation] of [the] [PlotSquared] plot of %player%`  
-`[the] home loc[ation] of %player%'s [PlotSquared] plot`  
+### All Plot IDs
+`[the] IDs of [all] [the] [PlotSquared] plots`    
 
-━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━  
+### IDs of all Plots of Player
+`[the] IDs of [all] [the] [PlotSquared] plots of %offlineplayer%`    
+`[the] IDs of [all] %offlineplayer%'s [PlotSquared] plots`    
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━  
+### ID of Plot at Location
+`[the] ID of [the] [PlotSquared] plot at %location%`  
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━  
 ### Home Location of Plot
-`[the] home loc[ation] of [the] [PlotSquared] plot at %location%`  
+`[the] home loc[ation] of [the] [PlotSquared] plot [with id] %string%`  
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━  
 ### Plot Owner
-`[the] owner of [the] [PlotSquared] plot at %location%`  
+`[the] owner of [the] [PlotSquared] plot [with id] %string%`  
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━  
 ### Plot Members
-`[the] members of [the] [PlotSquared] plot at %location%`  
+`[the] members of [the] [PlotSquared] plot [with id] %string%`  
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━  
 ### Plot Biome
-`[the] biome of [the] [PlotSquared] plot at %location%`  
+`[the] biome of [the] [PlotSquared] plot at [with id] %string%`  
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━  
 ### Plot Rating
-`[the] [average] rating of [the] [PlotSquared] plot at %location%`  
+`[the] [average] rating of [the] [PlotSquared] [with id] %string%`  
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━  
 ### Trusted Players of Plot
-`[the] trusted players of [the] [PlotSquared] plot at %location%`  
+`[the] trusted players of [the] [PlotSquared] plot at [with id] %string%`  
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━  
 ### Denied Players of Plot
-`[the] denied players of [the] [PlotSquared] plot at %location%`  
+`[the] denied players of [the] [PlotSquared] plot at [with id] %string%`  
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━  
 </details>
