@@ -1,4 +1,4 @@
-##### https://www.spigotmc.org/resources/advancedban.8695/
+##### https://www.spigotmc.org/resources/griefprevention.1884/
 
 <details>
 <summary>Events</summary>  
