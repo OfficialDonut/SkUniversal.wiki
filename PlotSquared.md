@@ -36,7 +36,7 @@ Note: IDs will be returned as a string in the form: "integer;integer;" i.e. "3;5
 ### Home Location of Plot
 `[the] home loc[ation] of [the] [PlotSquared] plot [with id] %string%`  
 
-Note: IDs will be returned as a string in the form: "integer;integer;" i.e. "3;5"  
+Note: The id must be a string in the form: "integer;integer;" i.e. "3;5"  
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━  
 ### Plot Owner
