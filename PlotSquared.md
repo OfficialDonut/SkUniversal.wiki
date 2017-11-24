@@ -40,7 +40,7 @@
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━  
 ### Plot Biome
-`[the] biome of [the] [PlotSquared] plot at [with id] %string%`  
+`[the] biome of [the] [PlotSquared] plot [with id] %string%`  
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━  
 ### Plot Rating
@@ -48,11 +48,11 @@
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━  
 ### Trusted Players of Plot
-`[the] trusted players of [the] [PlotSquared] plot at [with id] %string%`  
+`[the] trusted players of [the] [PlotSquared] plot [with id] %string%`  
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━  
 ### Denied Players of Plot
-`[the] denied players of [the] [PlotSquared] plot at [with id] %string%`  
+`[the] denied players of [the] [PlotSquared] plot [with id] %string%`  
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━  
 </details>
