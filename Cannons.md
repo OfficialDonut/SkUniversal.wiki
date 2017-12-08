@@ -60,6 +60,8 @@
 `event-player` - Player who used cannon      
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 
+</details>
+
 <details>
 <summary>Conditions</summary>
 
@@ -84,6 +86,8 @@
 `[the] cannon [with [the] id [of]] %string% is overheated`  
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 
+</details>
+
 <details>
 <summary>Effects</summary>
 
@@ -96,6 +100,8 @@
 `fire [the] cannon [with [the] id [of]] %string%[,] auto[ ]load %boolean%[,] (use|consume) ammo %boolean%`  
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 
+</details>
+
 <details>
 <summary>Expressions</summary>
 
