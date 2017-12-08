@@ -9,6 +9,7 @@ You can find the sytaxes for all events, conditions, effects, and expressions he
 - [Cannons](https://github.com/OfficialDonut/SkUniversal/wiki/Cannons)
 - [ClearLagg](https://github.com/OfficialDonut/SkUniversal/wiki/ClearLagg)
 - [CombatLog](https://github.com/OfficialDonut/SkUniversal/wiki/CombatLog)
+- [GriefPrevention](https://github.com/OfficialDonut/SkUniversal/wiki/GriefPrevention)
 - [Lockette](https://github.com/OfficialDonut/SkUniversal/wiki/Lockette)
 - [LockettePro](https://github.com/OfficialDonut/SkUniversal/wiki/LockettePro)
 - [LWC](https://github.com/OfficialDonut/SkUniversal/wiki/LWC)
