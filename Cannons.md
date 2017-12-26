@@ -126,6 +126,10 @@
 `[the] design [type] [name] of [the] cannon [with [the] id [of]] %string%`  
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 
+### Name   
+`[the] name of [the] cannon [with [the] id [of]] %string%`  
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 
 ### Soot   
 `[the] [amount of] soot in [the] cannon [with [the] id [of]] %string%`  
 
