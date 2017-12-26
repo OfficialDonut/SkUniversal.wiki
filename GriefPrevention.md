@@ -5,36 +5,36 @@
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 ### GriefPrevention Claim Deletion  
-`[on] [GriefPrevention] claim delet(e|ion)`
+`[on] [G[rief]P[revention]] claim delet(e|ion)`
 
 #### **Event expressions:**    
 `event-number` - The ID of the deleted claim  
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 ### GriefPrevention Claim Expiration  
-`[on] [GriefPrevention] claim expir(e|ation)`
+`[on] [G[rief]P[revention]] claim expir(e|ation)`
 
 #### **Event expressions:**    
 `event-number` - The ID of the expired claim  
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 ### GriefPrevention Prevent Block from Breaking  
-`[on] [GriefPrevention] prevent block [from] break[ing]`
+`[on] [G[rief]P[revention]] prevent block [from] break[ing]`
 
 #### **Event expressions:**    
 `event-player` - The player who tried to break  
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 ### GriefPrevention Prevent PvP  
-`[on] [GriefPrevention] prevent pvp`  
+`[on] [G[rief]P[revention]] prevent pvp`  
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 ### GriefPrevention Protect Drops  
-`[on] [GriefPrevention] protect [death] drops`
+`[on] [G[rief]P[revention]] protect [death] drops`
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 ### GriefPrevention Save Player  
-`[on] [GriefPrevention] save trapped player`
+`[on] [G[rief]P[revention]] save trapped player`
 
 #### **Event expressions:**    
 `event-player` - The trapped player    
@@ -62,7 +62,7 @@
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━  
 ### Owner of Claim
-`[the] owner of [the] [GriefPrevention] claim [with id] %number%`  
+`[the] owner of [the] v claim [with id] %number%`  
  
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 
 ### Claim Type  
@@ -82,38 +82,38 @@
  
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 
 ### Lesser Boundary Corner Location of Claim
-`[the] lesser boundary corner [loc[ation]] of [the] [GriefPrevention] claim [with id] %number%`  
+`[the] lesser boundary corner [loc[ation]] of [the] [G[rief]P[revention]] claim [with id] %number%`  
  
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 
 ### Greater Boundary Corner Location of Claim
-`[the] greater boundary corner [loc[ation]] of [the] [GriefPrevention] claim [with id] %number%` 
+`[the] greater boundary corner [loc[ation]] of [the] [G[rief]P[revention]] claim [with id] %number%` 
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━  
 ### Width of Claim
-`[the] width of [the] [GriefPrevention] claim [with id] %number%`  
+`[the] width of [the] [G[rief]P[revention]] claim [with id] %number%`  
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 ### Height of claim
-`[the] height of [the] [GriefPrevention] claim [with id] %number%`  
+`[the] height of [the] [G[rief]P[revention]] claim [with id] %number%`  
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━  
 ### Accrued Claim Blocks of Player
-`%offlineplayer%'s [GriefPrevention] accrued claim blocks`  
+`%offlineplayer%'s [G[rief]P[revention]] accrued claim blocks`  
  
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━  
 ### Accrued Claim Block Limit of Player
-`[the] [GriefPrevention] claim block limit of %offlineplayer%`  
-`%offlineplayer%'s [GriefPrevention] claim block limit`  
+`[the] [G[rief]P[revention]] claim block limit of %offlineplayer%`  
+`%offlineplayer%'s [G[rief]P[revention]] claim block limit`  
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━  
 ### Remaining Claim Blocks of Player
-`[the] remaining [GriefPrevention] claim blocks of %offlineplayer%`  
-`%offlineplayer%'s remaining [GriefPrevention] claim blocks`  
+`[the] remaining [G[rief]P[revention]] claim blocks of %offlineplayer%`  
+`%offlineplayer%'s remaining [G[rief]P[revention]] claim blocks`  
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━  
 ### Bonus Claim Blocks of Player
-`[the] bonus [GriefPrevention] claim blocks of %offlineplayer%`  
-`%offlineplayer%'s bonus [GriefPrevention] claim blocks`  
+`[the] bonus [G[rief]P[revention]] claim blocks of %offlineplayer%`  
+`%offlineplayer%'s bonus [G[rief]P[revention]] claim blocks`  
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 
 </details>
