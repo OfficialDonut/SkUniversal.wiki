@@ -5,7 +5,7 @@
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 ### Open Backpack  
-`open [an] editable %boolean% (back|mine)pack of %player% to %player%` 
+`open [an] editable %boolean% (back|mine)pack of %player% to %player%`   
 `open editable %boolean% %player%'s (back|mine)pack to %player%`   
 
 Note: For %boolean%, put true if you want it to be editable or false if you don't want it to be editable
