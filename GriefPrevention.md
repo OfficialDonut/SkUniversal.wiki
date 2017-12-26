@@ -62,11 +62,12 @@
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━  
 ### Owner of Claim
-`[the] owner of [the] v claim [with id] %number%`  
+`[the] owner of [the] claim [with id] %number%`  
  
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 
 ### Claim Type  
 `[the] [claim] type of [G[rief]P[revention]] claim [with id] %number%`  
+Note: This returns "basic", "admin", or "sub"    
  
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 
 ### Claim Explosions  
