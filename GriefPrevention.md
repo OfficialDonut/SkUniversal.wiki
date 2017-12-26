@@ -109,7 +109,7 @@
 </details>
 
 <details>
-<summary>Expressions</summary>
+<summary>Effects</summary>
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 ### Delete Claim
