@@ -48,7 +48,7 @@
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 ### Delete Claim
-`(delete|remove) the [G[rief]P[revention]] claim [with id] %number%`  
+`(delete|remove) the [G[rief]P[revention]] claim[s] [with id[s]] %numbers%`  
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━  
 </details>
