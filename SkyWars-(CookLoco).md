@@ -95,7 +95,7 @@
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━  
 ### Alive Players   
-`[all of] [the] [alive] players in SkyWars arenas [(named|with name)] %string%"`  
+`[all of] [the] [alive] players in [the] SkyWars arena [(named|with name)] %string%"`  
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━  
 </details
