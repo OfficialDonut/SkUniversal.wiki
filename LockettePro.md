@@ -23,7 +23,7 @@
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━  
 ### Create Sign   
-`(put|place) [a] [LockettePro] sign on [the] %string% [block]face of %block% with %player% as [the] owner`
+`(put|place) [a] [LockettePro] sign on [the] %string% [block]face of [the] %block% with %player% as [the] owner`
 
 Note: %string% must be north, south, east, or west (it will default to north if you put an invalid string)    
 
