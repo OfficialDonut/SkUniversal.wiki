@@ -5,15 +5,15 @@
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━  
 ### Is User
-`%player% is [a] [LockettePro] user of %block%`    
+`%player% is [a] [LockettePro] user of [the] %block%`    
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━  
 ### Is Locked
-`%block% is (locked|protected) [by LockettePro]`    
+`[the] %block% is (locked|protected) [by LockettePro]`    
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━  
 ### Is Lockable
-`%block% is (lockable|able to be locked) [by LockettePro]`    
+`[the] %block% is (lockable|able to be locked) [by LockettePro]`    
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━  
 </details>
@@ -35,8 +35,8 @@ Note: %string% must be north, south, east, or west (it will default to north if 
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━  
 ### Owner   
-`[LockettePro] owner of %block%`  
-`%block%'s [LockettePro] owner`  
+`[the] [LockettePro] owner of [the] %block%`  
+`[the] %block%'s [LockettePro] owner`  
 
 Note: It's possible for this to return the wrong player as the owner if there are 2 lock signs directly next to each other but otherwise it'll always be correct    
 
