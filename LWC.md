@@ -5,15 +5,15 @@
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━  
 ### Is Locked   
-`%block% is (locked|protected) [by LWC]`  
+`[the] %block% is (locked|protected) [by LWC]`  
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━  
 ### Has Access   
-`%player% (has access to|can access) [LWC] [(locked|protected)]] %block%`  
+`[the] %player% (has access to|can access) [LWC] [(locked|protected)]] [the] %block%`  
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━  
 ### Is Lockable   
-`%block% is [LWC] (lockable|protectable)`  
+`[the] %block% is [LWC] (lockable|protectable)`  
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━  
 </details>
@@ -23,7 +23,7 @@
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━  
 ### Remove Protection   
-`(remove|delete) [LWC] (protection|lock) from %block%`  
+`(remove|delete) [LWC] (protection|lock) from [the] %block%`  
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━  
 </details>
@@ -33,8 +33,8 @@
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━  
 ### Owner   
-`[the] [LWC] owner of %block%`  
-`%block%'s [LWC] owner`  
+`[the] [LWC] owner of [the] %block%`  
+`[the] %block%'s [LWC] owner`  
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━  
 ### Protection Amount   
