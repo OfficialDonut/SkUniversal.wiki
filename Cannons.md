@@ -122,6 +122,18 @@
 `[the] ids of [all] [the] cannons [with]in [the] sphere centered at %location% with radius %number%`  
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 
+### Owner   
+`[the] owner of [the] cannon [with [the] id [of]] %string%`  
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 
+### Location   
+`[the] loc[ation] of [the] cannon [with [the] id [of]] %string%`  
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 
+### Fuse   
+`[the] fuse [length] of [the] cannon [with [the] id [of]] %string%`  
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 
 ### Design   
 `[the] design [type] [name] of [the] cannon [with [the] id [of]] %string%`  
 
