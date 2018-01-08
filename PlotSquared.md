@@ -1,4 +1,23 @@
 ##### https://www.spigotmc.org/resources/plotsquared.1177/
+<details>
+<summary>Events</summary>  
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+### Plot Claim  
+`on [PlotSquared] plot claim[ing]`
+
+#### **Event values:**    
+`event-string` - ID of plot    
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 
+### Plot Delete  
+`on [PlotSquared] plot (delet(e|ion)|remov(e|al))`
+
+#### **Event values:**    
+`event-string` - ID of plot    
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 
+</details>
 
 <details>
 <summary>Conditions</summary>
@@ -73,6 +92,10 @@ Note: The id must be a string in the form: "integer;integer;" i.e. "3;5"
 `[the] denied players of [the] [PlotSquared] plot [with id] %string%`  
 
 Note: The id must be a string in the form: "integer;integer;" i.e. "3;5"  
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━  
+### Border Blocks
+`[the] border blocks at (height|y[-value]) %number% of [the] [PlotSquared] plot [with id] %string%`  
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━  
 </details>
