@@ -6,6 +6,7 @@ You can find the sytaxes for all events, conditions, effects, and expressions he
 - [AdvancedSurvivalGames](https://github.com/OfficialDonut/SkUniversal/wiki/AdvancedSurvivalGames)
 - [Autorank](https://github.com/OfficialDonut/SkUniversal/wiki/Autorank)
 - [BedWars](https://github.com/OfficialDonut/SkUniversal/wiki/BedWars)
+- [Bitcoin](https://github.com/OfficialDonut/SkUniversal/wiki/Bitcoin)
 - [Cannons](https://github.com/OfficialDonut/SkUniversal/wiki/Cannons)
 - [ClearLagg](https://github.com/OfficialDonut/SkUniversal/wiki/ClearLagg)
 - [CombatLog](https://github.com/OfficialDonut/SkUniversal/wiki/CombatLog)
