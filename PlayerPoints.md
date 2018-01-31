@@ -19,6 +19,7 @@
 `event-number` - How much the points changed by      
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 
+</details>
 <details>
 <summary>Expressions</summary>
 
