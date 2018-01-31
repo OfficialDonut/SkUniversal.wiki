@@ -16,6 +16,7 @@ You can find the sytaxes for all events, conditions, effects, and expressions he
 - [LWC](https://github.com/OfficialDonut/SkUniversal/wiki/LWC)
 - [MinePacks](https://github.com/OfficialDonut/SkUniversal/wiki/MinePacks)
 - [Parties](https://github.com/OfficialDonut/SkUniversal/wiki/Parties)
+- [PlayerPoints](https://github.com/OfficialDonut/SkUniversal/wiki/PlayerPoints)
 - [PlotSquared](https://github.com/OfficialDonut/SkUniversal/wiki/PlotSquared)
 - [PrisonMines](https://github.com/OfficialDonut/SkUniversal/wiki/PrisonMines)
 - [PvPLevels](https://github.com/OfficialDonut/SkUniversal/wiki/PvPLevels)
