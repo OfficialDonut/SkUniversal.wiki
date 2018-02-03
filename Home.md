@@ -13,6 +13,7 @@ You can find the sytaxes for all events, conditions, effects, and expressions he
 - [GriefPrevention](https://github.com/OfficialDonut/SkUniversal/wiki/GriefPrevention)
 - [Lockette](https://github.com/OfficialDonut/SkUniversal/wiki/Lockette)
 - [LockettePro](https://github.com/OfficialDonut/SkUniversal/wiki/LockettePro)
+- [LuckPerms](https://github.com/OfficialDonut/SkUniversal/wiki/LuckPerms)
 - [LWC](https://github.com/OfficialDonut/SkUniversal/wiki/LWC)
 - [MinePacks](https://github.com/OfficialDonut/SkUniversal/wiki/MinePacks)
 - [Parties](https://github.com/OfficialDonut/SkUniversal/wiki/Parties)
