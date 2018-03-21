@@ -24,6 +24,6 @@ You can find the sytaxes for all events, conditions, effects, and expressions he
 - [Shopkeepers](https://github.com/OfficialDonut/SkUniversal/wiki/Shopkeepers)
 - [SkyWars (CookLoco)](https://github.com/OfficialDonut/SkUniversal/wiki/SkyWars-(CookLoco))
 - [SkyWars (Daboross)](https://github.com/OfficialDonut/SkUniversal/wiki/SkyWars-(Daboross))
-- [SLimefun](https://github.com/OfficialDonut/SkUniversal/wiki/Slimefun)
+- [Slimefun](https://github.com/OfficialDonut/SkUniversal/wiki/Slimefun)
 
 
