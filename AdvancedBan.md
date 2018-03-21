@@ -56,7 +56,7 @@
  
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 
 ### Banner
-`[the] [AdvancedBan] banner of %offlineplayer%` 
+`[the] [AdvancedBan] banner of %offlineplayer%`   
 `%offlineplayer%'s [AdvancedBan] banner`  
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━  
