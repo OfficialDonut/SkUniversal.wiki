@@ -11,6 +11,6 @@
 ### Sliemfun Item   
 `[the] Slimefun item [(named|with name)] %string%`  
 
-Note: You can get the list of item names from the all items expression or [here](https://pastebin.com/hSP6W1uy):    
+Note: You can get the list of item names from the all items expression or [here](https://pastebin.com/hSP6W1uy)    
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 
