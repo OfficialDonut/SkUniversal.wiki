@@ -16,6 +16,7 @@
 
 <details>
 <summary>Conditions</summary>
+
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 
 ### Has Unlocked Research   
 `%offlineplayer% has [unlocked] [the] [Slimefun] research [with id] %integer%`  
@@ -25,6 +26,7 @@
 
 <details>
 <summary>Effects</summary>
+
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 
 ### Create Slimefun Item   
 `create [a] [new] Slimefun item %itemstack% with id %string% in category %string% with 
