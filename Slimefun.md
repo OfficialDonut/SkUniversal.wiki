@@ -8,7 +8,7 @@
 `[Slimefun] research unlock`
 
 #### **Event values:**    
-`event-player` - Plasyer who researched  
+`event-player` - Player who unlocked research  
 `event-number` - ID of research      
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 
