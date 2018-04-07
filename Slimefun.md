@@ -2,6 +2,7 @@
 
 <details>
 <summary>Events</summary>
+
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 ### Research Unlock  
 `[Slimefun] research unlock`
