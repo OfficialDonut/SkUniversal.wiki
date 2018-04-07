@@ -32,7 +32,7 @@
 `create [a] [new] Slimefun item %itemstack% with id %string% in category %string% with 
 recipe %itemstacks% with recipe type %string%`  
 
-Note: Only works in the script load event [Categories](https://pastebin.com/HF63gBBj) | [Recipe Types] (https://pastebin.com/G5thupbG)      
+Note: Only works in the script load event [Categories](https://pastebin.com/HF63gBBj) | [Recipe Types](https://pastebin.com/G5thupbG)      
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 
 ### Create Slimefun Research   
