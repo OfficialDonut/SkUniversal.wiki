@@ -21,6 +21,7 @@ You can find the sytaxes for all events, conditions, effects, and expressions he
 - [PlotSquared](https://github.com/OfficialDonut/SkUniversal/wiki/PlotSquared)
 - [PrisonMines](https://github.com/OfficialDonut/SkUniversal/wiki/PrisonMines)
 - [PvPLevels](https://github.com/OfficialDonut/SkUniversal/wiki/PvPLevels)
+- [ShopChest](https://github.com/OfficialDonut/SkUniversal/wiki/ShopChest)
 - [Shopkeepers](https://github.com/OfficialDonut/SkUniversal/wiki/Shopkeepers)
 - [SkyWars (CookLoco)](https://github.com/OfficialDonut/SkUniversal/wiki/SkyWars-(CookLoco))
 - [SkyWars (Daboross)](https://github.com/OfficialDonut/SkUniversal/wiki/SkyWars-(Daboross))
