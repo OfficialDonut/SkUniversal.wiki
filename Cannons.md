@@ -1,103 +1,32 @@
-###### https://dev.bukkit.org/projects/cannons
+###### https://www.spigotmc.org/resources/shopchest.11431/
 
 <details>
 <summary>Events</summary>  
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-### Cannon Fire  
-`cannon (fire|shoot)`
+### Shop Creation  
+`[ShopChest] shop creat(e|ion)`
 
 #### **Event values:**    
-`event-string` - ID of cannon  
-`event-player` - Player who fired cannon      
+`event-number` - ID of shop  
+`event-player` - Player who created shop      
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 
-### Cannon Destroy  
-`[on] cannon destroy`
+### Shop Deletion  
+`[ShopChest] shop remov(e|al)`
 
 #### **Event values:**    
-`event-string` - ID of cannon     
+`event-number` - ID of shop  
+`event-player` - Player who removed shop    
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 
-### Projectile Impact  
-`[on] cannon projectile impact`
+### Shop Transaction  
+`[ShopChest] transaction`
 
 #### **Event values:**    
-`event-location` - Impact location  
-`event-player` - Player who fired cannon      
-
-━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 
-### Cannon Pre-Creation  
-`[on] cannon pre[-]creat(e|ion)`
-
-#### **Event values:**    
-`event-string` - ID of cannon  
-`event-player` - Player who created cannon      
-
-━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 
-### Cannon Creation  
-`[on] cannon creat(e|ion)`
-
-#### **Event values:**    
-`event-string` - ID of cannon  
-`event-player` - Player who created cannon      
-
-━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 
-### Cannon Death  
-`[on] (cannon death|death by cannon)`
-
-#### **Event values:**    
-`event-string` - ID of cannon  
-`event-player` - Player who fired cannon      
-`event-entity` - Killed entity    
-
-━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 
-### Cannon Use  
-`[on] cannon (use|[inter]action)`
-
-#### **Event values:**    
-`event-string` - ID of cannon  
-`event-player` - Player who used cannon      
-
-━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 
-</details>
-
-<details>
-<summary>Conditions</summary>
-
-━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━  
-### Is Ready to Fire   
-`[the] cannon [with [the] id [of]] %string% is ready to fire`  
-
-━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 
-### Is Clean   
-`[the] cannon [with id] %string% is clean`  
-
-━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 
-### Projectile is Loaded   
-`[a] projectile is loaded in [the] cannon [with [the] id [of]] %string%`  
-
-━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 
-### Projectile is Pushed   
-`[the] projectile in [the] cannon [with [the] id [of]] %string% (is|has been) pushed`  
-
-━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 
-### Is Overheated   
-`[the] cannon [with [the] id [of]] %string% is overheated`  
-
-━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 
-</details>
-
-<details>
-<summary>Effects</summary>
-
-━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━  
-### Destroy Cannon   
-`destroy [the] cannon [with [the] id [of]] %string%[,] break blocks %boolean%[,] can explode %boolean%`  
-
-━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 
-### Fire Cannon   
-`fire [the] cannon [with [the] id [of]] %string%[,] auto[ ]load %boolean%[,] (use|consume) ammo %boolean%`  
+`event-string` - Transaction type: "BUY" or "SELL"  
+`event-number` - ID of shop      
+`event-player` - Player who bought/sold     
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 
 </details>
@@ -106,75 +35,45 @@
 <summary>Expressions</summary>
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━  
-### ID from Location   
-`[the] id of [the] cannon at %location%`  
+### Shop Limit   
+`[the] [ShopChest] shop limit of %player%`  
+`%player%'s [ShopChest] shop limit`  
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 
-### All IDs   
-`[the] ids of all cannons`  
+### All Shop IDs   
+`[[the] ids of] [all [of]] [the] [ShopChest] shops`  
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 
-### IDs in Box   
-`[the] ids of [all] [the] cannons [with]in [the] box centered at %location% with length %number%[,] width %number%[,] [and] height %number%`  
+### All Shop IDs of Player   
+`[[the] ids of] [all [of]] [the] [ShopChest] shops of %offlineplayer%`  
+`[[the] ids of] [all [of]] %offlineplayer%'s [ShopChest] shops`  
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 
-### IDs in Sphere   
-`[the] ids of [all] [the] cannons [with]in [the] sphere centered at %location% with radius %number%`  
+### Shop At Location   
+`[the] [id of [the]] [ShopChest] shop at %location%`  
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 
-### Owner   
-`[the] owner of [the] cannon [with [the] id [of]] %string%`  
+### Shop Vendor   
+`[the] (vendor|owner) of [the] [ShopChest] shop [with id] %number%`  
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 
-### Location   
-`[the] loc[ation] of [the] cannon [with [the] id [of]] %string%`  
+### Shop Product   
+`[the] (product|item) of [the] [ShopChest] shop [with id] %number%`  
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 
-### Fuse   
-`[the] fuse [length] of [the] cannon [with [the] id [of]] %string%`  
+### Shop Buy Price   
+`[the] buy price of [the] [ShopChest] shop [with id] %number%`  
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 
-### Design   
-`[the] design [type] [name] of [the] cannon [with [the] id [of]] %string%`  
+### Shop Sell Price   
+`[the] sell price of [the] [ShopChest] shop [with id] %number%`  
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 
-### Name   
-`[the] name of [the] cannon [with [the] id [of]] %string%`  
+### Shop Location   
+`[the] loc[ation] of [the] [ShopChest] shop [with id] %number%`  
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 
-### Soot   
-`[the] [amount of] soot in [the] cannon [with [the] id [of]] %string%`  
-
-━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 
-### Temperature   
-`[the] temp[erature] of [the] cannon [with [the] id [of]] %string%`  
-
-━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 
-### Critical Temperature   
-`[the] critical temp[erature] of [the] cannon [with [the] id [of]] %string%`  
-
-━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 
-### Load Time   
-`[the] load[ing] time of [the] cannon [with [the] id [of]] %string%`  
-
-━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 
-### Mass   
-`[the] mass of [the] cannon [with [the] id [of]] %string%`  
-
-━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 
-### Pitch   
-`[the] [aiming] pitch of [the] cannon [with [the] id [of]] %string%`  
-
-━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 
-### Yaw   
-`[the] [aiming] yaw of [the] cannon [with [the] id [of]] %string%`  
-
-━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 
-### Cannon Limit   
-`[the] cannon limit of %player%", "%player%'s cannon limit`  
-
-━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 
-### Cannons Built   
-`[the] (amount|number) of cannons %offlineplayer% has built`  
+### Shop Type   
+`"[the] type of [the] [ShopChest] shop [with id] %number%`  
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 
