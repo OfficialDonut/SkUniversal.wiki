@@ -70,6 +70,7 @@ if player is user of clicked block:
   <th><div title="Since which version it was added.">Since</div></th>
   <td>1.0</td>
 </table>
+
 ## Effects
  
 ### LockettePro - Lock Block
@@ -91,6 +92,7 @@ place a LockettePro sign on the north face of the clicked block with player as t
   <th><div title="Since which version it was added.">Since</div></th>
   <td>1.0</td>
 </table>
+
 ## Expressions
  
 ### LockettePro - Block Owner
