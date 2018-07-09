@@ -114,6 +114,7 @@ if loop-player is spectating a Bedwars game:
   <th><div title="Since which version it was added.">Since</div></th>
   <td>1.0</td>
 </table>
+
 ## Effects
  
 ### Bedwars - Join Game
@@ -201,6 +202,7 @@ stop bedwars game (player's bedwars game)
   <th><div title="Since which version it was added.">Since</div></th>
   <td>1.0</td>
 </table>
+
 ## Expressions
  
 ### Bedwars - Existing Games
