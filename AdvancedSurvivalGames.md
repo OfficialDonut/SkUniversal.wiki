@@ -47,6 +47,7 @@ if the player spectating a survival games game:
   <th><div title="Since which version it was added.">Since</div></th>
   <td>1.0</td>
 </table>
+
 ## Expressions
  
 ### AdvancedSurvivalGames - Alive Players
