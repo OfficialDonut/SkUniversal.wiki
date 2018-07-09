@@ -70,6 +70,7 @@ event-string
   <th><div title="It means if you can cancel this event from happening or not."><a href ="http://bensku.github.io/Skript/effects.html#EffCancelEvent">Cancellable</a></div></th>
   <td>false</td>
 </table>
+
 ## Effects
  
 ### LuckPerms - Add Prefix
@@ -157,6 +158,7 @@ remove %string% with priority [of] %number% from [the] [LuckPerm[s]] suffixes of
   <th><div title="Since which version it was added.">Since</div></th>
   <td>1.0</td>
 </table>
+
 ## Expressions
  
 ### LuckPerms - All Groups
