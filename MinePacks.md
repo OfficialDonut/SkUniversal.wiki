@@ -1,45 +1,148 @@
 ##### https://www.spigotmc.org/resources/minepacks-mc-1-7-1-12.19286/
 
-<details>
-<summary>Effects</summary>  
+## Summary
+  * [Conditions](#conditions)
+  * [Effects](#effects)
+  * [Expressions](#expressions)
+ 
+## Conditions
+ 
+### LWC - Is Block Protectable
+Checks if a block is protectable.
+ 
+```java
+if the clicked block is protectable:
+```
+<details><summary>Syntaxes</summary><p>
+ 
+```java
+[the] %block% is [LWC] (lockable|protectable)
+```
+ 
+</p></details>
+<p>
+</p>
+<table>
+  <th><div title="Since which version it was added.">Since</div></th>
+  <td>1.0</td>
+</table>
+ 
+---
+ 
+### LWC - Is Block Protected
+Checks if a block is protected.
+ 
+```java
+if clicked block is protected:
+```
+<details><summary>Syntaxes</summary><p>
+ 
+```java
+[the] %block% is (locked|protected) [by LWC]
+```
+ 
+</p></details>
+<p>
+</p>
+<table>
+  <th><div title="Since which version it was added.">Since</div></th>
+  <td>1.0</td>
+</table>
+ 
+---
+ 
+### LWC - Player Access
+Checks if a player has access to a block.
+ 
+```java
+if player has access to the clicked block:
+```
+<details><summary>Syntaxes</summary><p>
+ 
+```java
+[the] %player% (has access to|can access) [LWC] [(locked|protected)]] [the] %block%
+```
+ 
+</p></details>
+<p>
+</p>
+<table>
+  <th><div title="Since which version it was added.">Since</div></th>
+  <td>1.0</td>
+</table>
 
-━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-### Open Backpack  
-`open [an] editable %boolean% (back|mine)pack of %player% to %player%`   
-`open editable %boolean% %player%'s (back|mine)pack to %player%`   
+## Effects
+ 
+### LWC - Remove Protection
+Removes protection from a block.
+ 
+```java
+remove protection from clicked block
+```
+<details><summary>Syntaxes</summary><p>
+ 
+```java
+(remove|delete) [the] [LWC] (protection|lock) from [the] %block%
+```
+ 
+</p></details>
+<p>
+</p>
+<table>
+  <th><div title="Since which version it was added.">Since</div></th>
+  <td>1.0</td>
+</table>
 
-Note: For %boolean%, put true if you want it to be editable or false if you don't want it to be editable
-
-━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 
-### Add Item  
-`add %itemstack% to [the] (back|mine)pack of %player%`  
-`add %itemstack% to %player%'s (back|mine)pack`  
-
-━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 
-### Remove Item  
-`(remove|delete) %itemstack% from [the] (back|mine)pack of %player%`  
-`(remove|delete) %itemstack% from %player%'s (back|mine)pack`  
-
-━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 
-</details>
-
-<details>
-<summary>Expressions</summary>  
-
-━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-### Backpack Contents  
-`[the] (items in|contents of) [the] (back|mine)pack of %player%`  
-`[the] (items in|contents of) %player%'s (back|mine)pack`  
-
-━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 
-### Backpack Size  
-`[the] size of [the] (back|mine)pack of %player%`  
-`[the] size of %player%'s (back|mine)pack` 
-
-━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 
-### Item in Backpack Slot  
-`[[the ]item in] slot %integer% of [the] (back|mine)pack of %player%`  
-`[[the ]item in] slot %integer% of %player%'s (back|mine)pack`  
-
-━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 
-</details>
+## Expressions
+ 
+### LWC - Owner
+Returns the owner of a block.
+ 
+```java
+send "%the owner of the clicked block%"
+```
+<details><summary>Syntaxes</summary><p>
+ 
+```java
+[the] [LWC] owner of [the] %block%
+%block%'s [LWC] owner
+```
+ 
+</p></details>
+<p>
+</p>
+<table>
+  <th><div title="Since which version it was added.">Since</div></th>
+  <td>1.0</td>
+  <th><div title="What type it returns">Return type</div</th>
+  <td>Offlineplayer</td>
+  <th><div title="The possible modifiers that this expression accepts."><a href="http://bensku.github.io/Skript/effects.html#EffChange">Changers</a></div></th>
+  <td>none</td>
+</table>
+ 
+---
+ 
+### LWC - Prtection Number
+Returns the number of protections a player has.
+ 
+```java
+send "%the number of protections of player%"
+```
+<details><summary>Syntaxes</summary><p>
+ 
+```java
+[the] [(number|amount) of] [LWC] protections of %player%
+%player%'s [(number|amount) of] [LWC] protections
+```
+ 
+</p></details>
+<p>
+</p>
+<table>
+  <th><div title="Since which version it was added.">Since</div></th>
+  <td>1.0</td>
+  <th><div title="What type it returns">Return type</div</th>
+  <td>Number</td>
+  <th><div title="The possible modifiers that this expression accepts."><a href="http://bensku.github.io/Skript/effects.html#EffChange">Changers</a></div></th>
+  <td>none</td>
+</table>
