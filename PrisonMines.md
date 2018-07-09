@@ -48,6 +48,7 @@ if the mine with name "cool" is resetting:
   <th><div title="Since which version it was added.">Since</div></th>
   <td>1.0</td>
 </table>
+
 ## Effects
  
 ### PrisonMines - Reset Mine
@@ -69,6 +70,7 @@ reset [the] [PrisonMines] mine [(named|with name)] %string%
   <th><div title="Since which version it was added.">Since</div></th>
   <td>1.0</td>
 </table>
+
 ## Expressions
  
 ### PrisonMines - All Mines
