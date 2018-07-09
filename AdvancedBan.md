@@ -44,6 +44,7 @@ none
   <th><div title="It means if you can cancel this event from happening or not."><a href ="http://bensku.github.io/Skript/effects.html#EffCancelEvent">Cancellable</a></div></th>
   <td>false</td>
 </table>
+
 ## Conditions
  
 ### AdvancedBan - Is Banned
@@ -87,6 +88,7 @@ if the player is muted:
   <th><div title="Since which version it was added.">Since</div></th>
   <td>1.0</td>
 </table>
+
 ## Expressions
  
 ### AdvancedBan - Ban Reason
