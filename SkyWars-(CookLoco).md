@@ -106,6 +106,7 @@ event-player
   <th><div title="It means if you can cancel this event from happening or not."><a href ="http://bensku.github.io/Skript/effects.html#EffCancelEvent">Cancellable</a></div></th>
   <td>false</td>
 </table>
+
 ## Conditions
  
 ### SkyWars (CookLoco) - Has Kit
@@ -171,6 +172,7 @@ if player is spectating a skywars game:
   <th><div title="Since which version it was added.">Since</div></th>
   <td>1.0</td>
 </table>
+
 ## Expressions
  
 ### SkyWars (CookLoco) - All arenas
