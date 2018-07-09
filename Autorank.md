@@ -36,6 +36,7 @@ event-string
   <th><div title="It means if you can cancel this event from happening or not."><a href ="http://bensku.github.io/Skript/effects.html#EffCancelEvent">Cancellable</a></div></th>
   <td>true</td>
 </table>
+
 ## Expressions
  
 ### Autorank - All Requirements
