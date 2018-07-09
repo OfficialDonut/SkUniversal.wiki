@@ -69,6 +69,7 @@ make [the] bitcoin value (fluctuate|change) [randomly]
   <th><div title="Since which version it was added.">Since</div></th>
   <td>1.0</td>
 </table>
+
 ## Expressions
  
 ### Bitcoin - Amount In Bank
