@@ -38,7 +38,6 @@ event-number
   <th><div title="It means if you can cancel this event from happening or not."><a href ="http://bensku.github.io/Skript/effects.html#EffCancelEvent">Cancellable</a></div></th>
   <td>true</td>
 </table>
-
 ## Conditions
  
 ### Slimefun - Has Unlocked Research
@@ -60,7 +59,6 @@ if the player has unlocked the research with id 2048:
   <th><div title="Since which version it was added.">Since</div></th>
   <td>1.0</td>
 </table>
-
 ## Effects
  
 ### Slimefun - Add Research
@@ -85,6 +83,28 @@ add [the] [Slimefun] research [with id] %integer% to [the] [Slimefun] [item] [(n
  
 ---
  
+### Slimefun - Create Category
+Creates Slimefun category (it will not show up in the guide unless you create at least 1 item for it)
+ 
+```java
+create slimefun category named "Cool Stuff" with menu item dirt named "Cool Stuff" with priority 0
+```
+<details><summary>Syntaxes</summary><p>
+ 
+```java
+create [a] [new] [Slimefun] category [(named|with name)] %string% with [menu] item %itemstack% with (level|priority) %integer%
+```
+ 
+</p></details>
+<p>
+</p>
+<table>
+  <th><div title="Since which version it was added.">Since</div></th>
+  <td>1.0</td>
+</table>
+ 
+---
+ 
 ### Slimefun - Create Item
 Creates Slimefun item - Categories: https://pastebin.com/HF63gBBj | Recipe Types: https://pastebin.com/G5thupbG
  
@@ -95,7 +115,29 @@ create slimefun item dirt named "Cool Dirt" with lore "Not your ordinary dirt!" 
 <details><summary>Syntaxes</summary><p>
  
 ```java
-create [a] [new] Slimefun item %itemstack% with id %string% in category %string% with recipe %itemstacks% with recipe type %string%
+create [a] [new] [Slimefun] item %itemstack% with id %string% in category %string% with recipe %itemstacks% with recipe type %string%
+```
+ 
+</p></details>
+<p>
+</p>
+<table>
+  <th><div title="Since which version it was added.">Since</div></th>
+  <td>1.0</td>
+</table>
+ 
+---
+ 
+### Slimefun - Create Locked Category
+Creates Slimefun locked category (it will not show up in the guide unless you create at least 1 item for it)
+ 
+```java
+create locked slimefun category named "Locked Cool Stuff" with menu item dirt named "Locked Cool Stuff" with priority 0 with required categories "RESOURCES"
+```
+<details><summary>Syntaxes</summary><p>
+ 
+```java
+create [a] [new] locked [Slimefun] category [(named|with name)] %string% with [menu] item %itemstack% with (level|priority) %integer% with required categor(y|ies) %strings%
 ```
  
 </p></details>
@@ -171,7 +213,6 @@ unlock [the] [Slimefun] research [with id] %integer% for %player%
   <th><div title="Since which version it was added.">Since</div></th>
   <td>1.0</td>
 </table>
-
 ## Expressions
  
 ### Slimefun - All Researches
