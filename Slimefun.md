@@ -38,6 +38,7 @@ event-number
   <th><div title="It means if you can cancel this event from happening or not."><a href ="http://bensku.github.io/Skript/effects.html#EffCancelEvent">Cancellable</a></div></th>
   <td>true</td>
 </table>
+
 ## Conditions
  
 ### Slimefun - Has Unlocked Research
@@ -59,6 +60,7 @@ if the player has unlocked the research with id 2048:
   <th><div title="Since which version it was added.">Since</div></th>
   <td>1.0</td>
 </table>
+
 ## Effects
  
 ### Slimefun - Add Research
@@ -213,6 +215,7 @@ unlock [the] [Slimefun] research [with id] %integer% for %player%
   <th><div title="Since which version it was added.">Since</div></th>
   <td>1.0</td>
 </table>
+
 ## Expressions
  
 ### Slimefun - All Researches
