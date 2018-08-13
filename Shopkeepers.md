@@ -36,7 +36,7 @@ event-location
   <th><div title="Since which version it was added.">Since</div></th>
   <td>1.0</td>
   <th><div title="It means if you can cancel this event from happening or not."><a href ="http://bensku.github.io/Skript/effects.html#EffCancelEvent">Cancellable</a></div></th>
-  <td>false</td>
+  <td>true</td>
 </table>
  
 ---
@@ -59,8 +59,9 @@ on shopkeeper deletion:
  
 ```java
 event-player
-event-string
 event-location
+event-string
+event-integer
 ```
  
 </p></details>
@@ -70,7 +71,7 @@ event-location
   <th><div title="Since which version it was added.">Since</div></th>
   <td>1.0</td>
   <th><div title="It means if you can cancel this event from happening or not."><a href ="http://bensku.github.io/Skript/effects.html#EffCancelEvent">Cancellable</a></div></th>
-  <td>false</td>
+  <td>true</td>
 </table>
  
 ---
@@ -95,6 +96,7 @@ on shopkeeper trade completion:
 event-itemstack
 event-player
 event-string
+event-integer
 ```
  
 </p></details>
@@ -104,21 +106,21 @@ event-string
   <th><div title="Since which version it was added.">Since</div></th>
   <td>1.0</td>
   <th><div title="It means if you can cancel this event from happening or not."><a href ="http://bensku.github.io/Skript/effects.html#EffCancelEvent">Cancellable</a></div></th>
-  <td>false</td>
+  <td>true</td>
 </table>
 
 ## Conditions
  
-### Shopkeepers - Does Shopkeeper Exist
-Checks if a shopkeeper with a certain name exists.
+### Shopkeepers - Is Shopkeeper
+Checks if an entity is a shopkeeper.
  
 ```java
-if a shopkeeper named "cool" exists:
+if event-entity is a shopkeeper:
 ```
 <details><summary>Syntaxes</summary><p>
  
 ```java
-[a] [shop]keeper [(named|with name)] %string% exists
+%entity% is [a] [shop]keeper
 ```
  
 </p></details>
@@ -131,16 +133,16 @@ if a shopkeeper named "cool" exists:
  
 ---
  
-### Shopkeepers - Is Shopkeeper
-Checks if an entity is a shopkeeper.
+### Shopkeepers - Shopkeeper Exists
+Checks if a shopkeeper with a certain ID exists.
  
 ```java
-if event-entity is a shopkeeper:
+if shopkeeper with id 1 exists:
 ```
 <details><summary>Syntaxes</summary><p>
  
 ```java
-%entity% is [a] [shop]keeper
+[a] [shop]keeper [with id] %integer% exists
 ```
  
 </p></details>
@@ -162,7 +164,7 @@ delete the shopkeeper named {shopkeepers::%player%}
 <details><summary>Syntaxes</summary><p>
  
 ```java
-(delete|remove) [the] [shop]keeper [(named|with name)] %string%
+(delete|remove) [the] [shop]keeper [with id] %integer%
 ```
  
 </p></details>
@@ -179,12 +181,12 @@ delete the shopkeeper named {shopkeepers::%player%}
 Returns the names of all shopkeepers.
  
 ```java
-send "%the names of all shopkeepers"
+send "%the IDs of all shopkeepers"
 ```
 <details><summary>Syntaxes</summary><p>
  
 ```java
-[[the ]names of] [all] [the] [existing] [shop]keepers
+[[the ]IDs of] [all] [the] [existing] [shop]keepers
 ```
  
 </p></details>
@@ -194,23 +196,24 @@ send "%the names of all shopkeepers"
   <th><div title="Since which version it was added.">Since</div></th>
   <td>1.0</td>
   <th><div title="What type it returns">Return type</div</th>
-  <td>Text</td>
+  <td>integer</td>
   <th><div title="The possible modifiers that this expression accepts."><a href="http://bensku.github.io/Skript/effects.html#EffChange">Changers</a></div></th>
   <td>none</td>
 </table>
  
 ---
  
-### Shopkeepers - Shopkeeper Amount
-Returns the amount of shopkeepers a player has.
+### Shopkeepers - Shopkeeper ID of Entity
+Returns the shopkeeper ID of an entity.
  
 ```java
-send "%the amount of shopkeepers of player"
+send "%the shopkeeper ID of event-entity"
 ```
 <details><summary>Syntaxes</summary><p>
  
 ```java
-[the] (amount|number) of [shop]keepers of %player%
+[the] [shop]keeper ID of %entity%
+%entity%'s [shop]keeper ID
 ```
  
 </p></details>
@@ -220,7 +223,7 @@ send "%the amount of shopkeepers of player"
   <th><div title="Since which version it was added.">Since</div></th>
   <td>1.0</td>
   <th><div title="What type it returns">Return type</div</th>
-  <td>Number</td>
+  <td>integer</td>
   <th><div title="The possible modifiers that this expression accepts."><a href="http://bensku.github.io/Skript/effects.html#EffChange">Changers</a></div></th>
   <td>none</td>
 </table>
@@ -228,15 +231,15 @@ send "%the amount of shopkeepers of player"
 ---
  
 ### Shopkeepers - Shopkeeper Location
-Returns the location of a shopkeeper
+Returns the location of a shopkeeper.
  
 ```java
-send "%the location of the shopkeeper named {shopkeepers::%player%}"
+send "%the location of the shopkeeper with id 1"
 ```
 <details><summary>Syntaxes</summary><p>
  
 ```java
-[the] loc[ation] of [the] [shop]keeper [(named|with name)] %string%
+[the] loc[ation] of [the] [shop]keeper [with id] %integer%
 ```
  
 </p></details>
@@ -248,22 +251,21 @@ send "%the location of the shopkeeper named {shopkeepers::%player%}"
   <th><div title="What type it returns">Return type</div</th>
   <td>Location</td>
   <th><div title="The possible modifiers that this expression accepts."><a href="http://bensku.github.io/Skript/effects.html#EffChange">Changers</a></div></th>
-  <td>set</td>
+  <td>none</td>
 </table>
  
 ---
  
-### Shopkeepers - Shopkeeper Name of Entity
-Returns the shopkeeper name of an entity.
+### Shopkeepers - Shopkeeper Name
+Returns the name of a shopkeeper.
  
 ```java
-send "%the shopkeeper name of event-entity"
+send "%the name of the shopkeeper with id 1"
 ```
 <details><summary>Syntaxes</summary><p>
  
 ```java
-[the] [shop]keeper name of [the] %entity%
-%entity%'s [shop]keeper name
+[the] name of [the] [shop]keeper [with id] %integer%
 ```
  
 </p></details>
@@ -276,4 +278,57 @@ send "%the shopkeeper name of event-entity"
   <td>Text</td>
   <th><div title="The possible modifiers that this expression accepts."><a href="http://bensku.github.io/Skript/effects.html#EffChange">Changers</a></div></th>
   <td>set</td>
+</table>
+ 
+---
+ 
+### Shopkeepers - Shopkeeper at Location
+Returns the ID of the shopkeeper at a location.
+ 
+```java
+send "%the ID of the shopkeeper at player's location"
+```
+<details><summary>Syntaxes</summary><p>
+ 
+```java
+[the] ID of [the] [shop]keeper at %location%
+```
+ 
+</p></details>
+<p>
+</p>
+<table>
+  <th><div title="Since which version it was added.">Since</div></th>
+  <td>1.0</td>
+  <th><div title="What type it returns">Return type</div</th>
+  <td>integer</td>
+  <th><div title="The possible modifiers that this expression accepts."><a href="http://bensku.github.io/Skript/effects.html#EffChange">Changers</a></div></th>
+  <td>none</td>
+</table>
+ 
+---
+ 
+### Shopkeepers - Shopkeepers of Player
+Returns the IDs of the shopkeepers of a player.
+ 
+```java
+send "%the shopkeepers of player"
+```
+<details><summary>Syntaxes</summary><p>
+ 
+```java
+[[the ]IDs of] [all] [the] [shop]keepers of %offlineplayer%
+[[all] [the ]IDs of] %offlineplayer%'s [shop]keepers
+```
+ 
+</p></details>
+<p>
+</p>
+<table>
+  <th><div title="Since which version it was added.">Since</div></th>
+  <td>1.0</td>
+  <th><div title="What type it returns">Return type</div</th>
+  <td>integer</td>
+  <th><div title="The possible modifiers that this expression accepts."><a href="http://bensku.github.io/Skript/effects.html#EffChange">Changers</a></div></th>
+  <td>none</td>
 </table>
