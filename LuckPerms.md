@@ -12,7 +12,7 @@ Called when a player is demoted.
  
 ```java
 on luckperms demote:
-	broadcast "%event-player% was demoted from %event-string% to %luckperms group of player%!"
+	broadcast "%event-offlineplayer% was demoted from %event-string% to %luckperms group of player%!"
 ```
 <details><summary>Syntaxes</summary><p>
  
@@ -40,12 +40,45 @@ event-string
  
 ---
  
+### On LuckPerms - Group Change
+Called when a player's group changes.
+ 
+```java
+on luckperms group change:
+	broadcast "group of %event-offlineplayer% changed from %old group% to %new group%!"
+```
+<details><summary>Syntaxes</summary><p>
+ 
+```java
+[on] [LuckPerm[s]] [player] group change
+```
+ 
+</p></details>
+<details><summary>Event values</summary><p>
+ 
+```java
+event-offlineplayer
+event-string
+```
+ 
+</p></details>
+<p>
+</p>
+<table>
+  <th><div title="Since which version it was added.">Since</div></th>
+  <td>1.0</td>
+  <th><div title="It means if you can cancel this event from happening or not."><a href ="http://bensku.github.io/Skript/effects.html#EffCancelEvent">Cancellable</a></div></th>
+  <td>false</td>
+</table>
+ 
+---
+ 
 ### On LuckPerms - Promote Event
 Called when a player is promoted.
  
 ```java
 on luckperms promote:
-	broadcast "%event-player% was promoted from %event-string% to %luckperms group of player%!"
+	broadcast "%event-offlineplayer% was promoted from %event-string% to %luckperms group of player%!"
 ```
 <details><summary>Syntaxes</summary><p>
  
@@ -210,6 +243,56 @@ send "%the luckperms group of player%"
   <td>Text</td>
   <th><div title="The possible modifiers that this expression accepts."><a href="http://bensku.github.io/Skript/effects.html#EffChange">Changers</a></div></th>
   <td>set</td>
+</table>
+ 
+---
+ 
+### LuckPerms - New Group
+Returns the new group of a player in the group change event.
+ 
+**No examples available yet.**
+<details><summary>Syntaxes</summary><p>
+ 
+```java
+[the] new [LuckPerm[s]] group [of player]
+player's new [LuckPerm[s]] group
+```
+ 
+</p></details>
+<p>
+</p>
+<table>
+  <th><div title="Since which version it was added.">Since</div></th>
+  <td>1.0</td>
+  <th><div title="What type it returns">Return type</div</th>
+  <td>Text</td>
+  <th><div title="The possible modifiers that this expression accepts."><a href="http://bensku.github.io/Skript/effects.html#EffChange">Changers</a></div></th>
+  <td>none</td>
+</table>
+ 
+---
+ 
+### LuckPerms - Old Group
+Returns the old group of a player in the group change event.
+ 
+**No examples available yet.**
+<details><summary>Syntaxes</summary><p>
+ 
+```java
+[the] old [LuckPerm[s]] group [of player]
+player's old [LuckPerm[s]] group
+```
+ 
+</p></details>
+<p>
+</p>
+<table>
+  <th><div title="Since which version it was added.">Since</div></th>
+  <td>1.0</td>
+  <th><div title="What type it returns">Return type</div</th>
+  <td>Text</td>
+  <th><div title="The possible modifiers that this expression accepts."><a href="http://bensku.github.io/Skript/effects.html#EffChange">Changers</a></div></th>
+  <td>none</td>
 </table>
  
 ---
