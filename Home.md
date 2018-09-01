@@ -1572,6 +1572,7 @@ event-number
   <th><div title="It means if you can cancel this event from happening or not."><a href ="http://bensku.github.io/Skript/effects.html#EffCancelEvent">Cancellable</a></div></th>
   <td>true</td>
 </table>
+
 ## Conditions
  
 ### AdvancedBan - Is Banned
@@ -2386,6 +2387,7 @@ offlineplayer% has(n't| not) [unlocked] [the] [Slimefun] research [with ID] %int
   <th><div title="Since which version it was added.">Since</div></th>
   <td>1.0</td>
 </table>
+
 ## Effects
  
 ### Bedwars - Join Game
@@ -3161,6 +3163,7 @@ unlock [the] [Slimefun] research [with ID] %integer% for %player%
   <th><div title="Since which version it was added.">Since</div></th>
   <td>1.0</td>
 </table>
+
 ## Expressions
  
 ### AdvancedBan - Ban Reason
