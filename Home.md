@@ -1,4 +1,3 @@
 # Welcome to the SkUniversal wiki! 
  
-https://skripthub.net/docs/
-
+[![SkriptHubViewTheDocs](http://skripthub.net/static/addon/ViewTheDocsButton.png)](http://skripthub.net/docs/?addon=SkUniversal)
